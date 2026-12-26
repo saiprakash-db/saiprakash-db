@@ -13,13 +13,16 @@
 
 ## 👋 Who I Am
 
-I'm Sai Prakash, a B.Tech Artificial Intelligence graduate from Anurag University (2022–2026), building skills across **data engineering, analytics, and backend development**.
+I'm Sai Prakash, a B.Tech Artificial Intelligence graduate from Anurag University (2022–2026) with hands-on project experience in **data analytics, data engineering, backend software development, and AI applications**.
 
-I use **SQL and Python** to prepare, transform, and analyze data. I work with ETL, data validation, Databricks, and Power BI. I also build backend projects with **Java, Spring Boot, and FastAPI**, focusing on reliable database transactions, REST APIs, and AI integrations.
+I build data pipelines, analyze business data, and develop backend APIs using **Python, SQL, Java, Spring Boot, FastAPI, and MySQL**. My projects cover reliable database transactions, automated testing, containerized services, and LLM integration.
 
-> From reliable data preparation to clear insights and better decisions.
+**Open to entry-level roles in Hyderabad and freelance projects:**
 
-**Open to:** Entry-level **Data Engineer** and **Data Analyst** roles in Hyderabad, as well as freelance projects.
+- **Data Analyst / Data Engineer:** SQL, Python, ETL, Databricks, Power BI, and data validation.
+- **Software Engineer / Backend Developer:** Java, Spring Boot, Python, FastAPI, REST APIs, MySQL, and automated testing.
+- **Java Developer / Python Developer:** Object-oriented programming, backend services, database integration, and API development.
+- **AI Application Developer / Junior AI Engineer:** Gemini API, LLM integration, structured outputs, machine learning workflows, and model evaluation.
 
 ---
 
@@ -57,22 +60,23 @@ I use **SQL and Python** to prepare, transform, and analyze data. I work with ET
 ### 🤖 AI / ML
 - **Churn Analysis**: Exploring customer churn and retention patterns
 - **Cohort Analysis**: Comparing retention across customer groups
-- **Machine Learning**: Applying ML concepts in data projects
-- **Generative AI & LLM Integration**: Using the Gemini API with structured outputs, validation, and evidence-based code review
+- **Machine Learning**: Building and evaluating classification models, including logistic regression and random forest, with MLflow experiment tracking
+- **Generative AI & LLM Integration**: Integrating the Gemini API, designing prompts for structured JSON output, and validating model responses against source evidence
 
 ### 💻 Backend Development
-- **Java & Spring Boot**: Developing REST APIs with transactional services and database persistence
-- **Python & FastAPI**: Building and validating API endpoints and integrating external services
-- **MySQL, JPA & SQLAlchemy**: Relational data modeling, database access, and transactions
+- **Java, OOP & Spring Boot**: Developing layered REST APIs using object-oriented programming, Spring Data JPA, Hibernate, Maven, and transactional services
+- **Python & FastAPI**: Designing REST APIs using Pydantic validation, GitHub REST API integration, and structured error responses
+- **MySQL, JPA & SQLAlchemy**: Relational schema design, ORM-based persistence, transaction management, and SQL queries
 - **Flyway & Alembic**: Managing database schema migrations
-- **API Reliability**: Idempotency, concurrency control, audit logging, validation, and error handling
+- **API Reliability**: Atomic transactions, idempotency, database row locking, audit logging, and correlation IDs
+- **API Security**: Key-based access control, request limits, and secret screening in AI review workflows
 
 ### 🛠️ Developer Tools
 - **Git & GitHub**: Version control, project documentation, and publishing work
 - **Docker & Docker Compose**: Running isolated application and database environments
-- **GitHub Actions**: Automating tests and continuous integration
+- **GitHub Actions**: Continuous integration, automated build checks, and test workflows
 - **Postman & Swagger/OpenAPI**: API testing and documentation
-- **JUnit & Pytest**: Automated unit and integration testing
+- **JUnit, MockMvc & Pytest**: Unit, API contract, and integration testing, with JaCoCo and pytest-cov coverage reports
 
 ---
 
@@ -83,15 +87,15 @@ Analyzed sales, customer, and delivery performance in Brazilian e-commerce data.
 *SQL · Databricks AI/BI* · [View project](https://github.com/saiprakash-db/olist-ecommerce-data-analysis)
 
 **🎵 Subscription Churn Prediction**  
-Explored subscriber churn and cohort retention using a Databricks workflow.  
+Built a churn prediction and cohort retention workflow in Databricks, with feature engineering, MLflow tracking, and model evaluation.  
 *Python · Databricks · MLflow · Power BI* · [View project](https://github.com/saiprakash-db/subscription-churn-prediction-databricks)
 
 **💳 LedgerGuard | Payment API**  
-Built a Java backend that simulates INR payments using atomic transfers, idempotency, concurrency control, and audit logs.  
+Built a Java backend that simulates INR payments using atomic transfers, idempotency, concurrency control, and audit logs. Verified the service with 49 portable tests and 45 live MySQL integration tests.  
 *Java · Spring Boot · MySQL · Docker · Flyway* · [View project](https://github.com/saiprakash-db/ledgerguard-payment-api)
 
 **🤖 ReviewMate | AI Code Review API**  
-Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, validates findings against code diffs, and stores review history and analytics in MySQL.  
+Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, validates findings against code diffs, and stores review history and analytics in MySQL. Verified it with 184 automated tests, including MySQL integration tests.  
 *Python · FastAPI · Gemini API · MySQL · Docker* · [View project](https://github.com/saiprakash-db/reviewmate-ai)
 
 ---
@@ -131,6 +135,9 @@ Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, v
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
 ![Alembic](https://img.shields.io/badge/Alembic-4B5563?style=for-the-badge)
@@ -139,6 +146,7 @@ Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, v
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
@@ -174,7 +182,7 @@ English · Telugu · Hindi
 
 ---
 
-*Turning data into decisions.*
+*Building reliable data systems, backend services, and AI applications.*
 
 ## 💻 Tech Stack
 
