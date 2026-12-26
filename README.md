@@ -13,9 +13,9 @@
 
 ## 👋 Who I Am
 
-I'm Sai Prakash, a B.Tech Artificial Intelligence graduate from Anurag University (2022–2026), building skills across **data engineering and data analytics**.
+I'm Sai Prakash, a B.Tech Artificial Intelligence graduate from Anurag University (2022–2026), building skills across **data engineering, analytics, and backend development**.
 
-I use **SQL and Python** to prepare, transform, and analyze data. I'm developing my data engineering skills through **ETL, data validation, and Databricks workflows**, and use **Power BI** to share clear, actionable insights.
+I use **SQL and Python** to prepare, transform, and analyze data. I work with ETL, data validation, Databricks, and Power BI. I also build backend projects with **Java, Spring Boot, and FastAPI**, focusing on reliable database transactions, REST APIs, and AI integrations.
 
 > From reliable data preparation to clear insights and better decisions.
 
@@ -25,10 +25,10 @@ I use **SQL and Python** to prepare, transform, and analyze data. I'm developing
 
 ## 🚀 What I'm Working On
 
-- 🔭 Building my data analysis portfolio
-- 🌱 Learning advanced SQL, data storytelling, dashboards, and AI
-- 👯 Open to collaborating on analysis projects and dashboards
-- 💬 Ask me about SQL, Python for data, Power BI, and churn analysis
+- 🔭 Building data and backend engineering projects
+- 🌱 Learning advanced SQL, backend development, and AI integrations
+- 👯 Open to collaborating on data, backend, and AI projects
+- 💬 Ask me about SQL, Python, Power BI, and REST API development
 - ⚡ Fun fact: I love cricket, and I enjoy looking at the data behind every match
 
 ---
@@ -58,13 +58,25 @@ I use **SQL and Python** to prepare, transform, and analyze data. I'm developing
 - **Churn Analysis**: Exploring customer churn and retention patterns
 - **Cohort Analysis**: Comparing retention across customer groups
 - **Machine Learning**: Applying ML concepts in data projects
+- **Generative AI & LLM Integration**: Using the Gemini API with structured outputs, validation, and evidence-based code review
+
+### 💻 Backend Development
+- **Java & Spring Boot**: Developing REST APIs with transactional services and database persistence
+- **Python & FastAPI**: Building and validating API endpoints and integrating external services
+- **MySQL, JPA & SQLAlchemy**: Relational data modeling, database access, and transactions
+- **Flyway & Alembic**: Managing database schema migrations
+- **API Reliability**: Idempotency, concurrency control, audit logging, validation, and error handling
 
 ### 🛠️ Developer Tools
 - **Git & GitHub**: Version control, project documentation, and publishing work
+- **Docker & Docker Compose**: Running isolated application and database environments
+- **GitHub Actions**: Automating tests and continuous integration
+- **Postman & Swagger/OpenAPI**: API testing and documentation
+- **JUnit & Pytest**: Automated unit and integration testing
 
 ---
 
-## 📊 Featured Projects
+## 🚀 Featured Projects
 
 **🛒 Olist E-Commerce Data Analysis**  
 Analyzed sales, customer, and delivery performance in Brazilian e-commerce data.  
@@ -74,12 +86,21 @@ Analyzed sales, customer, and delivery performance in Brazilian e-commerce data.
 Explored subscriber churn and cohort retention using a Databricks workflow.  
 *Python · Databricks · MLflow · Power BI* · [View project](https://github.com/saiprakash-db/subscription-churn-prediction-databricks)
 
+**💳 LedgerGuard | Payment API**  
+Built a Java backend that simulates INR payments using atomic transfers, idempotency, concurrency control, and audit logs.  
+*Java · Spring Boot · MySQL · Docker · Flyway* · [View project](https://github.com/saiprakash-db/ledgerguard-payment-api)
+
+**🤖 ReviewMate | AI Code Review API**  
+Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, validates findings against code diffs, and stores review history and analytics in MySQL.  
+*Python · FastAPI · Gemini API · MySQL · Docker* · [View project](https://github.com/saiprakash-db/reviewmate-ai)
+
 ---
 
 ## 🎯 Skills and Expertise
 
 ### 🐍 Programming
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -106,15 +127,30 @@ Explored subscriber churn and cohort retention using a Databricks workflow.
 [![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://www.databricks.com/)
 [![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org/)
 
+### 💻 Backend Development
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-4B5563?style=for-the-badge)
+
 ### 🛠️ Developer Tools
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### 🤖 AI / ML
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-8E44AD?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge)
 ![Churn Analysis](https://img.shields.io/badge/Churn_Analysis-FF6B6B?style=for-the-badge)
 ![Cohort Analysis](https://img.shields.io/badge/Cohort_Analysis-00A896?style=for-the-badge)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ### ✨ Modern AI Stack
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai/)
