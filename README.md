@@ -29,38 +29,38 @@ I use **SQL and Python** to prepare, transform, and analyze data. I'm developing
 - 🌱 Learning advanced SQL, data storytelling, dashboards, and AI
 - 👯 Open to collaborating on analysis projects and dashboards
 - 💬 Ask me about SQL, Python for data, Power BI, and churn analysis
-- ⚡ Fun fact: I love cricket—every match is a dataset
+- ⚡ Fun fact: I love cricket, and I enjoy looking at the data behind every match
 
 ---
 
 ## 🧠 Core Technical Strengths
 
 ### 📊 Data Analytics
-- **Exploratory Data Analysis (EDA)** — Inspecting datasets, finding patterns, and identifying data quality issues
-- **SQL & Python** — Querying, cleaning, transforming, and analyzing data
-- **Pandas & NumPy** — Preparing and exploring datasets
-- **Power BI & Dashboards** — Presenting trends and findings through clear visual reports
-- **Excel** — Data cleaning and quick analysis
+- **Exploratory Data Analysis (EDA)**: Inspecting datasets, finding patterns, and identifying data quality issues
+- **SQL & Python**: Querying, cleaning, transforming, and analyzing data
+- **Pandas & NumPy**: Preparing and exploring datasets
+- **Power BI & Dashboards**: Presenting trends and findings through clear visual reports
+- **Excel**: Data cleaning and quick analysis
 
 ### ⚙️ Data Engineering
-- **ETL & ELT** — Moving data from source systems and preparing it for analysis; ETL transforms before loading, while ELT loads first and transforms in the target platform
-- **Data Warehousing** — Organizing and storing data for reliable querying, reporting, and analytics
-- **Workflow Automation** — Scheduling and coordinating repeatable data preparation and pipeline steps
-- **Data Cleaning & Transformation** — Preparing consistent, usable datasets
-- **Data Validation** — Checking data quality and consistency during preparation
-- **Databricks** — Working with notebooks, data workflows, and AI/BI dashboards
+- **ETL & ELT**: Moving data from source systems and preparing it for analysis. ETL transforms data before loading, while ELT loads it first and transforms it in the target platform
+- **Data Warehousing**: Organizing and storing data for reliable querying, reporting, and analytics
+- **Workflow Automation**: Scheduling and coordinating repeatable data preparation and pipeline steps
+- **Data Cleaning & Transformation**: Preparing consistent, usable datasets
+- **Data Validation**: Checking data quality and consistency during preparation
+- **Databricks**: Working with notebooks, data workflows, and AI/BI dashboards
 
 ### ☁️ Platforms
-- **Databricks** — Notebooks, analytics workflows, and AI/BI dashboards
-- **MLflow** — Tracking machine learning experiments and results
+- **Databricks**: Notebooks, analytics workflows, and AI/BI dashboards
+- **MLflow**: Tracking machine learning experiments and results
 
 ### 🤖 AI / ML
-- **Churn Analysis** — Exploring customer churn and retention patterns
-- **Cohort Analysis** — Comparing retention across customer groups
-- **Machine Learning** — Applying ML concepts in data projects
+- **Churn Analysis**: Exploring customer churn and retention patterns
+- **Cohort Analysis**: Comparing retention across customer groups
+- **Machine Learning**: Applying ML concepts in data projects
 
 ### 🛠️ Developer Tools
-- **Git & GitHub** — Version control, project documentation, and publishing work
+- **Git & GitHub**: Version control, project documentation, and publishing work
 
 ---
 
@@ -126,9 +126,9 @@ Explored subscriber churn and cohort retention using a Databricks workflow.
 
 ## 🎓 Education & Certifications
 
-- **B.Tech, Artificial Intelligence** — Anurag University · 2022–2026
-- **Deloitte Data Analytics Job Simulation** — Forage
-- **SQL and Relational Databases 101** — IBM Skills Network
+- **B.Tech, Artificial Intelligence**, Anurag University (2022–2026)
+- **Deloitte Data Analytics Job Simulation** (Forage)
+- **SQL and Relational Databases 101** (IBM Skills Network)
 
 ---
 
