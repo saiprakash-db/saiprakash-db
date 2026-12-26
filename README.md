@@ -15,14 +15,14 @@
 
 I'm Sai Prakash, a B.Tech Artificial Intelligence graduate from Anurag University (2022–2026) with hands-on project experience in **data analytics, data engineering, backend software development, and AI applications**.
 
-I build data pipelines, analyze business data, and develop backend APIs using **Python, SQL, Java, Spring Boot, FastAPI, and MySQL**. My projects cover reliable database transactions, automated testing, containerized services, and LLM integration.
+I build data pipelines, analyze business data, and develop backend APIs using **Python, SQL, Java, Spring Boot, FastAPI, and MySQL**. My projects cover reliable database transactions, automated testing, containerized services using **Docker and Docker Compose**, and LLM integration.
 
 **Open to entry-level roles in Hyderabad and freelance projects:**
 
 - **Data Analyst / Data Engineer:** SQL, Python, ETL, Databricks, Power BI, and data validation.
-- **Software Engineer / Backend Developer:** Java, Spring Boot, Python, FastAPI, REST APIs, MySQL, and automated testing.
-- **Java Developer / Python Developer:** Object-oriented programming, backend services, database integration, and API development.
-- **AI Application Developer / Junior AI Engineer:** Gemini API, LLM integration, structured outputs, machine learning workflows, and model evaluation.
+- **Software Engineer / Backend Developer:** Java, Spring Boot, Python, FastAPI, REST APIs, MySQL, Docker, Docker Compose, and automated testing.
+- **Java Developer / Python Developer:** Object-oriented programming, backend services, database integration, API development, and containerization.
+- **AI Application Developer / Junior AI Engineer:** Gemini API, LLM integration, structured outputs, machine learning workflows, model evaluation, and containerized AI services.
 
 ---
 
@@ -56,6 +56,7 @@ I build data pipelines, analyze business data, and develop backend APIs using **
 ### ☁️ Platforms
 - **Databricks**: Notebooks, analytics workflows, and AI/BI dashboards
 - **MLflow**: Tracking machine learning experiments and results
+- **Docker & Docker Compose**: Building container images and running reproducible application, database, and migration environments
 
 ### 🤖 AI / ML
 - **Churn Analysis**: Exploring customer churn and retention patterns
@@ -70,10 +71,11 @@ I build data pipelines, analyze business data, and develop backend APIs using **
 - **Flyway & Alembic**: Managing database schema migrations
 - **API Reliability**: Atomic transactions, idempotency, database row locking, audit logging, and correlation IDs
 - **API Security**: Key-based access control, request limits, and secret screening in AI review workflows
+- **Containerized Backend Services**: Packaging Java and Python APIs with Docker, and using Docker Compose to run them alongside MySQL
 
 ### 🛠️ Developer Tools
 - **Git & GitHub**: Version control, project documentation, and publishing work
-- **Docker & Docker Compose**: Running isolated application and database environments
+- **Docker & Docker Compose**: Container builds, service configuration, health checks, volumes, and isolated development and test environments
 - **GitHub Actions**: Continuous integration, automated build checks, and test workflows
 - **Postman & Swagger/OpenAPI**: API testing and documentation
 - **JUnit, MockMvc & Pytest**: Unit, API contract, and integration testing, with JaCoCo and pytest-cov coverage reports
@@ -92,11 +94,11 @@ Built a churn prediction and cohort retention workflow in Databricks, with featu
 
 **💳 LedgerGuard | Payment API**  
 Built a Java backend that simulates INR payments using atomic transfers, idempotency, concurrency control, and audit logs. Verified the service with 49 portable tests and 45 live MySQL integration tests.  
-*Java · Spring Boot · MySQL · Docker · Flyway* · [View project](https://github.com/saiprakash-db/ledgerguard-payment-api)
+*Java · Spring Boot · MySQL · Docker · Docker Compose · Flyway* · [View project](https://github.com/saiprakash-db/ledgerguard-payment-api)
 
 **🤖 ReviewMate | AI Code Review API**  
 Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, validates findings against code diffs, and stores review history and analytics in MySQL. Verified it with 184 automated tests, including MySQL integration tests.  
-*Python · FastAPI · Gemini API · MySQL · Docker* · [View project](https://github.com/saiprakash-db/reviewmate-ai)
+*Python · FastAPI · Gemini API · MySQL · Docker · Docker Compose* · [View project](https://github.com/saiprakash-db/reviewmate-ai)
 
 ---
 
@@ -130,6 +132,8 @@ Built a FastAPI backend that analyzes public GitHub pull requests with Gemini, v
 ### ☁️ Platforms
 [![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://www.databricks.com/)
 [![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org/)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-1D63ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### 💻 Backend Development
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -210,6 +214,7 @@ English · Telugu · Hindi
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
   <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker_Compose-1D63ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
